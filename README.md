@@ -1,0 +1,2 @@
+# buildcore
+for base guild!
